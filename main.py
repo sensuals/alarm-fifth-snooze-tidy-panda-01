@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Fifth snooze. I have clocked out, left your cold coffee a note, "
-    "and told the 7:40 bus you are walking."
+    "Fifth snooze: roll call — eyes closed, toes curled, "
+    "bladder furious. Only your thumb reported for duty."
 )
 
 
